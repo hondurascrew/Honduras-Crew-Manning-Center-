@@ -1,0 +1,67 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honduras Crew Manning Center | Official Site</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --navy: #002147; --gold: #f1c40f; }
+        body { font-family: 'Arial', sans-serif; }
+        .bg-navy { background-color: var(--navy); color: white; }
+        .hero-section {
+            background: linear-gradient(rgba(0,33,71,0.7), rgba(0,33,71,0.7)), url('1.jpg');
+            background-size: cover; background-position: center; padding: 100px 0; color: white; text-align: center;
+        }
+        .navbar-brand img { height: 60px; border-radius: 50%; border: 2px solid white; }
+        .gallery-img { width: 100%; height: 250px; object-fit: cover; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+        .btn-whatsapp { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; border-radius: 50px; padding: 15px 20px; font-size: 24px; z-index: 1000; box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/50496642397" class="btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="Logo HCMC.jpg" alt="Logo">
+                <span class="ms-3 fw-bold">HCMC HONDURAS</span>
+            </a>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Professional Crew Manning</h1>
+            <p class="lead fs-3">Leading Maritime Recruitment Agency in Tela, Honduras.</p>
+        </div>
+    </header>
+
+    <section class="container py-5">
+        <h2 class="text-center mb-5 fw-bold text-uppercase">Our Fleet & Operations</h2>
+        <div class="row">
+            <div class="col-md-4"><img src="2.jpg" class="gallery-img" alt="Crew"></div>
+            <div class="col-md-4"><img src="3.jpg" class="gallery-img" alt="Ship"></div>
+            <div class="col-md-4"><img src="4.jpeg" class="gallery-img" alt="Officer"></div>
+            <div class="col-md-6"><img src="5.jpeg" class="gallery-img" alt="Logistics"></div>
+            <div class="col-md-6"><img src="6.jpg" class="gallery-img" alt="Vessel"></div>
+        </div>
+    </section>
+
+    <footer class="bg-navy py-5 text-center">
+        <div class="container">
+            <img src="Logo HCMC.jpg" alt="Logo" style="height: 80px; border-radius: 50%; margin-bottom: 20px;">
+            <p class="mb-1"><strong>Address:</strong> Col. Montefresco, Tela, Atlántida, Honduras</p>
+            <p class="mb-1"><strong>Phone:</strong> +504 9664-2397</p>
+            <p><strong>Email:</strong> siremahcrew@siremah.org</p>
+            <hr class="bg-light opacity-25">
+            <p class="small opacity-50">&copy; 2026 Honduras Crew Manning Center.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
